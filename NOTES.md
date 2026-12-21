@@ -1,5 +1,6 @@
-Frame Extract 1.0.2
+Frame Extract 1.0.3.
 
-- Quick tips now open on top of the editor the first time, so you see them straight away. Once you close them they never come back (only a fresh install shows them again).
+- A frame you edit while a batch save is still running is no longer wrongly marked as Saved when the batch saves the earlier version. The unsaved-frame warning stays until the edited frame is saved.
+- Frames and exports are only counted as saved once the gallery has actually added them.
 
-Android 10 or later.
+Installs over the earlier version and keeps everything.
