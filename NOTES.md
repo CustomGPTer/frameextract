@@ -1,6 +1,7 @@
-Frame Extract 1.0.3.
+Frame Extract 1.0.4
 
-- A frame you edit while a batch save is still running is no longer wrongly marked as Saved when the batch saves the earlier version. The unsaved-frame warning stays until the edited frame is saved.
-- Frames and exports are only counted as saved once the gallery has actually added them.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Frame Extract follows your phone's language, or pick one in Settings > Look and feel > Language.
 
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Install over your current Frame Extract to keep everything.
